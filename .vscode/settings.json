@@ -1,0 +1,7 @@
+{
+  "emmet.includeLanguages": {
+    "postcss": "scss"
+  },
+  "editor.formatOnSave": true,
+  "javascript.validate.enable": true
+}
